@@ -118,6 +118,7 @@
 | German Bionic | Germany | Exoskeletons | [Website](https://www.germanbionic.com) • [Careers](https://www.germanbionic.com/careers/) • [Linkedin](https://www.linkedin.com/company/german-bionic/) |
 | Piap Space | Poland | Space robotics | [Website](https://piap.space) • [Careers](https://piap.space/careers/) • [Linkedin](https://www.linkedin.com/company/piap-space/) |
 | Wandelbots | Germany | Robot programming | [Website](https://www.wandelbots.com) • [Careers](https://www.wandelbots.com/en/career/) • [Linkedin](https://www.linkedin.com/company/wandelbots/) |
+| Sunkorva | China | Solar panel cleaning robots and PV cleaning equipment | [Website](https://sunkorva.com) |
 
 ### Components
 
